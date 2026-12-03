@@ -26,8 +26,8 @@ jobs:
           npm install -g newman-reporter-htmlextra
 
       - name: Run Collection
-        run: 
-          newman run 'SimpleCollection.json'\
+        run: |
+          newman run 'SimpleCollection.json' \
           -r cli,htmlextra \
           --reporter-htmlextra-export ./newman/index.html
 
